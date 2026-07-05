@@ -6,7 +6,12 @@
     "license": "AGPL-3",
     "category": "Sales",
     "depends": ["sale_management", "stock"],
-    "data": [],
+    "data": [
+        "security/security.xml",
+        "views/product_view.xml",
+        "views/res_config_settings_view.xml",
+        "views/wizard_view.xml",
+    ],
     "installable": True,
     "application": False,
 }

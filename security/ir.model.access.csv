@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cpss_override_manager,access.cpss.override.manager,model_cpss_confirm_override,your_module.group_allow_below_min_stock,1,1,1,1
